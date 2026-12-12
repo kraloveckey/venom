@@ -939,6 +939,7 @@ See also *[`awesome-osint`](https://github.com/jivoi/awesome-osint)*.
 * [`SimplyEmail`](https://github.com/SimplySecurity/SimplyEmail) – Email recon made fast and easy.
 * [`snov.io`](snov.io/email-finder) – Find any email. Anywhere.
 * [`WhatBreach`](https://github.com/Ekultek/WhatBreach) – Search email addresses and discover all known breaches that this email has been seen in, and download the breached database if it is publicly available.
+* [`UserSearch`](https://usersearch.com/) – Email, phone and username research with premium OSINT data from multiple providers; full access requires an account and premium data is paid.
 
 ### Metadata harvesting and analysis
 

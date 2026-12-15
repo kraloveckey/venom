@@ -969,6 +969,7 @@ See also *[`awesome-osint`](https://github.com/jivoi/awesome-osint)*.
 * [`iHUNT Intelligence FRAMEWORK`](https://nitinpandey.in/ihunt/) – Focuses on gathering information from free and open-source tools or resources. The intention is to help people find free and open source combined OSINT, GEOINT, SOCMINT and HUMINT resources for research or practice purposes, especially Law Enforcement and Intelligence Officers.
 * [`investigator`](https://github.com/abhijithb200/investigator) – Online handy-recon tool.
 * [`NetBootcamp OSINT Tools`](http://netbootcamp.org/osinttools/) – Collection of OSINT links and custom Web interfaces to other services.
+* [`NetAPI`](https://netapi.com/datasets-all-domains/) – Daily datasets of all registered domains in 1,400+ TLDs with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains registered and deleted in the last 24 hours.
 * [`OSINT Framework`](http://osintframework.com/) – Collection of various OSINT tools broken out by category.
 * [`whatsmyname`](https://whatsmyname.app/) – This tool allows you to enumerate usernames across many websites.
 * [`WiGLE.net`](https://wigle.net/) – Information about wireless networks world-wide, with user-friendly desktop and web applications.

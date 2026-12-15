@@ -1693,6 +1693,7 @@ See also *[`Proxies and Machine-in-the-Middle (MITM) Tools`](#proxies-and-machin
 * [`Ruby Programming by @Sdogruyol`](https://github.com/Sdogruyol/awesome-ruby) – The de-facto language for writing exploits.
 * [`Ruby Programming by @dreikanter`](https://github.com/dreikanter/ruby-bookmarks) – The de-facto language for writing exploits.
 * [`Ruby Programming by @markets`](https://github.com/markets/awesome-ruby) – The de-facto language for writing exploits.
+* [`Awesome Cyber Security Heaven`](https://github.com/RanaKhan77/awesome-cyber-security-heaven) – A large curated collection of free cyber security resources across pentest, OSINT, threat intel, DFIR, DevSecOps and AI/LLM security.
 
 ------
 

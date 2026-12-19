@@ -657,6 +657,7 @@ See also *[`Awesome Suricata`](https://github.com/satta/awesome-suricata)* – A
 * [`ipdeny`](https://www.ipdeny.com/ipblocks/) – All country IP block files are provided in CIDR format.
 * [`myip`](https://myip.ms/) – Live Whois IP Source.
 * [`subnet-calculator`](https://www.subnet-calculator.com/cidr.php) – The CIDR Calculator enables CIDR network calculations using IP address, subnet mask, mask bits, maximum required IP addresses and maximum required subnets.
+* [`CIDR Calculator`](https://jhooq.com/tools/cidr-calculator/) – IPv4 and IPv6 CIDR calculator in the browser: usable hosts with AWS, Azure and Google Cloud reserved addresses, IP range to CIDR, overlap check, merge and VLSM split.
 
 ### Honey Pot / Honey Net
 

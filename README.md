@@ -997,6 +997,7 @@ See also *[`Web Accessible Source Code Ripping Tools`](#web-accessible-source-co
 * [`webscreenshot`](https://github.com/maaaaz/webscreenshot) – Simple script to take screenshots of websites from a list of sites.
 * [`WhatWaf`](https://github.com/Ekultek/WhatWaf) – Detect and bypass web application firewalls and protection systems.
 * [`WhatWeb`](https://github.com/urbanadventurer/WhatWeb) – Website fingerprinter.
+* [`es-chromium`](https://eyalsec.com/tools/es-chromium) – Online DOM XSS scanner that shows where URL data reaches HTML or script in a page.
 
 ------
 

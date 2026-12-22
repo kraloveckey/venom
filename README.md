@@ -974,6 +974,7 @@ See also *[`awesome-osint`](https://github.com/jivoi/awesome-osint)*.
 * [`OSINT Framework`](http://osintframework.com/) – Collection of various OSINT tools broken out by category.
 * [`whatsmyname`](https://whatsmyname.app/) – This tool allows you to enumerate usernames across many websites.
 * [`WiGLE.net`](https://wigle.net/) – Information about wireless networks world-wide, with user-friendly desktop and web applications.
+* [`Telegram Channel Viewer`](https://scrapingrabbit.com/free-tools/telegram-channel-viewer) – Shows a public Telegram channel without an account or the app: subscriber count, description and newest posts with views and links, with CSV export.
 
 ### Source code repository searching tools
 

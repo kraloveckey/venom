@@ -1382,6 +1382,7 @@ See also *[`Awesome Threat Modeling`](https://github.com/redshiftzero/awesome-th
 * [`python-dshield`](https://github.com/rshipp/python-dshield) – Pythonic interface to the Internet Storm Center/DShield API.
 * [`python-stix2`](https://github.com/oasis-open/cti-python-stix2) – Python APIs for serializing and de-serializing Structured Threat Information eXpression (STIX) JSON content.
 * [`SBL / XBL / PBL / DBL / DROP / ROKSO`](http://www.spamhaus.org/) – The Spamhaus Project is an international nonprofit organization whose mission is to track the Internet's spam operations and sources, to provide dependable realtime anti-spam protection for Internet networks, to work with Law Enforcement Agencies to identify and pursue spam and malware gangs worldwide, and to lobby governments for effective anti-spam legislation.
+* [`Scanify`](https://scanify.to/) – Checks a link, file, QR code or IP address for phishing and malware. One free scan a day without an account.
 * [`Sigma`](https://github.com/Neo23x0/sigma) – Generic signature format for SIEM systems.
 * [`Threat Bus`](https://github.com/tenzir/threatbus) – Threat intelligence dissemination layer to connect security tools.
 * [`ThreatIngestor`](https://github.com/InQuest/ThreatIngestor) – Extendable tool to extract and aggregate IOCs from threat feeds.

@@ -692,6 +692,7 @@ See also *[`awesome-honeypots`](https://github.com/paralax/awesome-honeypots)* �
 * [`FIR`](https://github.com/certsocietegenerale/FIR) – Fast Incident Response, a cybersecurity incident management platform.
 * [`ftagent-lite`](https://github.com/Flowtriq/ftagent-lite) – Lightweight open-source DDoS traffic monitor for Linux. Per-packet inspection detects attack types in real time, with PCAP capture and alerting.
 * [`Icinga`](https://icinga.com/) – Modular redesign of Nagios with pluggable user interfaces.
+* [`IsDownNow`](https://isdownnow.com/) – Instant web utility to check whether a website or major service is down, with live outage tracking, HTTP status checks, DNS lookup, and SSL certificate inspection.
 * [`httpry`](http://dumpsterventures.com/jason/httpry/) – httpry is a specialized packet sniffer designed for displaying and logging HTTP traffic. It is not intended to perform analysis itself, but to capture, parse, and log the traffic for later analysis. It can be run in real-time displaying the traffic as it is parsed, or as a daemon process that logs to an output file. It is written to be as lightweight and flexible as possible, so that it can be easily adaptable to different applications.
 * [`httpx`](https://github.com/projectdiscovery/httpx) – Fast and multi-purpose HTTP toolkit that allows running multiple probes using the retryablehttp library. It is designed to maintain result reliability with an increased number of threads.
 * [`justniffer`](http://justniffer.sourceforge.net/) – Justniffer is a network protocol analyzer that captures network traffic and produces logs in a customized way, can emulate Apache web server log files, track response times and extract all "intercepted" files from the HTTP traffic.
@@ -701,6 +702,7 @@ See also *[`awesome-honeypots`](https://github.com/paralax/awesome-honeypots)* �
 * [`Nagios`](https://nagios.org) – Popular network and service monitoring solution and reporting platform.
 * [`netronome`](https://github.com/autobrr/netronome) – A modern network speed testing and monitoring tool built with Go and React. A complete network performance monitoring solution with distributed agents, real-time metrics, and beautiful visualizations.
 * [`ngrep`](http://ngrep.sourceforge.net/) – ngrep strives to provide most of GNU grep's common features, applying them to the network layer. ngrep is a pcap-aware tool that will allow you to specify extended regular or hexadecimal expressions to match against data payloads of packets. It currently recognizes IPv4/6, TCP, UDP, ICMPv4/6, IGMP and Raw across Ethernet, PPP, SLIP, FDDI, Token Ring and null interfaces, and understands BPF filter logic in the same fashion as more common packet sniffing tools, such as tcpdump and snoop.
+* [`NoCert`](https://nocert.io/) – Discovers public and internal TLS certificates and alerts before they expire. Free plan for professional use with 50 active certificates.
 * [`Node Security Platform`](https://nodesecurity.io/) – Similar feature set to Snyk, but free in most cases, and very cheap for others.
 * [`ntopng`](http://www.ntop.org/products/traffic-analysis/ntop/) – Ntopng is a network traffic probe that shows the network usage, similar to what the popular top Unix command does.
 * [`OpenNMS`](https://opennms.org/) – Free and feature-rich networking monitoring system.
@@ -719,7 +721,6 @@ See also *[`awesome-honeypots`](https://github.com/paralax/awesome-honeypots)* �
 * [`uptime-kuma`](https://github.com/louislam/uptime-kuma) – Fancy self-hosted monitoring tool.
 * [`VAST`](https://github.com/tenzir/vast) – Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation.
 * [`Zabbix`](https://www.zabbix.com/) – Mature, enterprise-level platform to monitor large-scale IT environments.
-* [`NoCert`](https://nocert.io/) – Discovers public and internal TLS certificates and alerts before they expire. Free plan for professional use with 50 active certificates.
   
 ### Network Reconnaissance Tools
 

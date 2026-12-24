@@ -857,6 +857,7 @@ See also *[`Web Proxies Intercepting`](#web-proxies-intercepting)*.
 * [`OpenZITI`](https://openziti.github.io/) – Open source initiative focused on bringing Zero Trust to any application via an overlay network.
 * [`Tailscale`](https://tailscale.com/) – Managed freemium mesh VPN service built on top of WireGuard.
 * [`tinc`](https://tinc-vpn.org/) – Free Software mesh VPN implemented entirely in userspace.
+* [`WireGuard Manager`](https://wg.vpnsmith.com/) - Hosted web panel to manage WireGuard peers across several servers, with key generation, per-device configs and QR codes. Free for up to 3 peers, paid plan beyond.
 
 ### Wireless Network Tools
 

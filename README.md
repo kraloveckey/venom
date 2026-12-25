@@ -620,6 +620,7 @@ See also *[`Awesome Password Cracking`](https://github.com/shogo82148/awesome-pa
 * [`ipset`](https://ipset.netfilter.org/) – Framework inside the Linux kernel, which can be administered by the ipset utility. Depending on the type, an IP set may store IP addresses, networks, (TCP/UDP) port numbers, MAC addresses, interface names or combinations of them in a way, which ensures lightning speed when matching an entry against a set.
 * [`OPNsense`](https://opnsense.org/) – is an open source, easy-to-use and easy-to-build FreeBSD based firewall and routing platform. OPNsense includes most of the features available in expensive commercial firewalls, and more in many cases. It brings the rich feature set of commercial offerings with the benefits of open and verifiable sources.
 * [`pfSense`](https://www.pfsense.org/) – Firewall and Router FreeBSD distribution.
+* [`Net Labs`](https://protagonistlabs.app/netlabs/?utm_source=venom&utm_medium=listing&utm_campaign=growth-2026-12) – Per-program network monitor and firewall for Windows and Linux that stops a program with no rule before its first packet and asks. Paid, with a 14-day free trial.
 
 ### IDS / IPS / Host IDS / Host IPS
 

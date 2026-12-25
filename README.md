@@ -721,6 +721,7 @@ See also *[`awesome-honeypots`](https://github.com/paralax/awesome-honeypots)* �
 * [`uptime-kuma`](https://github.com/louislam/uptime-kuma) – Fancy self-hosted monitoring tool.
 * [`VAST`](https://github.com/tenzir/vast) – Open source security data pipeline engine for structured event data, supporting high-volume telemetry ingestion, compaction, and retrieval; purpose-built for security content execution, guided threat hunting, and large-scale investigation.
 * [`Zabbix`](https://www.zabbix.com/) – Mature, enterprise-level platform to monitor large-scale IT environments.
+* [`Event Labs`](https://protagonistlabs.app/eventlabs/?utm_source=venom&utm_medium=listing&utm_campaign=growth-2026-12) – Windows Event Log browser whose RDP attack report lists every address that tried to log on, with its failed logons, the accounts it tried and whether it got in. Paid, with a 14-day free trial.
   
 ### Network Reconnaissance Tools
 

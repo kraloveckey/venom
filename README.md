@@ -582,6 +582,7 @@ See also *[`Awesome Password Cracking`](https://github.com/shogo82148/awesome-pa
 * [`THC Hydra`](https://github.com/vanhauser-thc/thc-hydra) – Online password cracking tool with built-in support for many network protocols, including HTTP, SMB, FTP, telnet, ICQ, MySQL, LDAP, IMAP, VNC, and more.
 * [`Tsunami`](https://github.com/google/tsunami-security-scanner) – General purpose network security scanner with an extensible plugin system for detecting high severity vulnerabilities with high confidence.
 * [`Zarp`](https://github.com/hatRiot/zarp) – Network attack tool centered around the exploitation of local networks.
+* [`CUBE Config Health Check`](https://iptbuzz.github.io/cube-config-health-check/) – Browser page that checks a Cisco CUBE (session border controller) running config for toll fraud gaps, TLS mistakes and known bugs. The config stays in the browser.
 
 ### Anti-Spam
 

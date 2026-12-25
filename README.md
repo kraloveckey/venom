@@ -437,7 +437,8 @@ See also *[`Awesome Forensics`](https://github.com/Cugu/awesome-forensics)* – 
 * [`Bubblewrap`](https://github.com/containers/bubblewrap) – Sandboxing tool for use by unprivileged Linux users.
 * [`Dangerzone`](https://dangerzone.rocks/) – Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF.
 * [`Firejail`](https://firejail.wordpress.com/) – SUID program that reduces the risk of security breaches by restricting the running environment.
-  
+  * [`AgentVault`](https://github.com/ofraMesseJ/AgentVault) – Open-source Python AI agent execution runtime with 9 sandboxed tools, Docker isolation, WebSocket gateway, and HTTP 402 spend-limit controls.
+
 ------
 
 ## Exfiltration Tools

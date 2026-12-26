@@ -1713,6 +1713,7 @@ See also *[`Proxies and Machine-in-the-Middle (MITM) Tools`](#proxies-and-machin
 * [`development/curlconverter`](https://curlconverter.com/) – Convert curl commands to Python, JavaScript and more.
 * [`development/Text to ASCII`](http://patorjk.com/software/taag/) – Text to ASCII Art Generator (TAAG).
 * [`funny/genact`](https://github.com/svenstaro/genact) – Nonsense activity generator.
+* [`ShortcutGrid`](https://shortcutgrid.com/) - Free keyboard shortcuts, symbols, Alt codes and printable cheat sheets, no sign-up.
 
 ------
 

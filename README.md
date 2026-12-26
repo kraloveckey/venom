@@ -1593,6 +1593,7 @@ See also *[`Proxies and Machine-in-the-Middle (MITM) Tools`](#proxies-and-machin
 * [`WebReaver`](https://www.webreaver.com/) – Commercial, graphical web application vulnerability scanner designed for macOS.
 * [`WPScan`](https://wpscan.org/) – Black box WordPress vulnerability scanner.
 * [`ZAP`](https://www.owasp.org/index.php/OWASP_Zed_Attack_Proxy_Project) – The Zed Attack Proxy (ZAP) is an easy to use integrated penetration testing tool for finding vulnerabilities in web applications. It is designed to be used by people with a wide range of security experience and as such is ideal for developers and functional testers who are new to penetration testing. ZAP provides automated scanners as well as a set of tools that allow you to find security vulnerabilities manually.
+* [`Barrion`](https://barrion.io/ai-pentesting) – Commercial agentic pentesting for web applications and APIs, run on demand or on a schedule.
 
 ------
 

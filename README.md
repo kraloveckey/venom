@@ -437,6 +437,7 @@ See also *[`Awesome Forensics`](https://github.com/Cugu/awesome-forensics)* – 
 * [`Bubblewrap`](https://github.com/containers/bubblewrap) – Sandboxing tool for use by unprivileged Linux users.
 * [`Dangerzone`](https://dangerzone.rocks/) – Take potentially dangerous PDFs, office documents, or images and convert them to a safe PDF.
 * [`Firejail`](https://firejail.wordpress.com/) – SUID program that reduces the risk of security breaches by restricting the running environment.
+* [`virtax`](https://github.com/boxd-sh/virtax) – Source-available platform that runs untrusted workloads in KVM microVMs, with isolated networks and per-machine egress rules.
   
 ------
 

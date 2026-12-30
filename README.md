@@ -346,6 +346,7 @@ See also *[`Awesome Fuzzing`](https://github.com/secfigo/Awesome-Fuzzing)* – A
 * [`dkimvalidator`](https://dkimvalidator.com/) – DKIM, SPF, SpamAssassin Email Validator.
 * [`spf-policy-tester`](https://vamsoft.com/support/tools/spf-policy-tester) – SPF Policy Tester.
 * [`spf`](https://mxtoolbox.com/spf.aspx) – SPF Record Check – Lookup SPF Records.
+* [`dmarc-report-reader`](https://traqxsoftware.com/dmarc-report-reader) – Open DMARC Aggregate Reports (XML, ZIP, GZ) in Your Browser and See Who Sends Email as Your Domain.
 
 ------
 

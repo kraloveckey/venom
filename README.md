@@ -310,6 +310,7 @@ See also *[`Awesome Fuzzing`](https://github.com/secfigo/Awesome-Fuzzing)* – A
 * [`Conftest`](https://conftest.dev/) – Utility to help you write tests against structured configuration data.
 * [`DefectDojo`](https://www.defectdojo.org/) – Application vulnerability management tool built for DevOps.
 * [`Dependency Combobulator`](https://github.com/apiiro/combobulator) – Framework to detect and prevent dependency confusion leakage.
+* [`Dependency Radar`](https://github.com/phil-on1407/dependency-radar) – Local-first dependency scanner tracing vulnerable lockfiles.
 * [`DynInst`](https://dyninst.org/dyninst) – Tools for binary instrumentation, analysis, and modification.
 * [`DynamoRIO`](https://dynamorio.org/) – Runtime code manipulation system.
 * [`Egalito`](https://egalito.org/) – Binary recompiler and instrumentation framework.

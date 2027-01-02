@@ -862,6 +862,7 @@ See also *[`Web Proxies Intercepting`](#web-proxies-intercepting)*.
 * [`Tailscale`](https://tailscale.com/) – Managed freemium mesh VPN service built on top of WireGuard.
 * [`tinc`](https://tinc-vpn.org/) – Free Software mesh VPN implemented entirely in userspace.
 * [`WireGuard Manager`](https://wg.vpnsmith.com/) - Hosted web panel to manage WireGuard peers across several servers, with key generation, per-device configs and QR codes. Free for up to 3 peers, paid plan beyond.
+* [`Proxy Workbench`](https://github.com/DavidVoitenko/proxy-workbench) – Free, open-source VPN and proxy app that finds public servers itself, checks them on your device and switches when one stops.
 
 ### Wireless Network Tools
 
